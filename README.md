@@ -1,32 +1,20 @@
 # Smart Campus Service Management
 
-This is a personal side project I built to solve a problem I noticed at my college — when something breaks (a light, the Wi-Fi, a tap), there's no easy way for students to report it and actually track whether it gets fixed. So I built a simple web app for that.
+When a classroom projector breaks, reporting it is only half the problem. Students also need to know who’s working on it and when it’s fixed. I built Smart Campus to keep everyone looking at the same request.
 
-Built it using React, Firebase, and TypeScript. Learned a lot along the way — especially about Firebase security rules and deploying frontend apps.
+[Open the app](https://campus-fdb87.web.app/) · [Explore the walkthrough without signing in](https://shreyank-parmar.vercel.app/)
 
+![Smart Campus service request interface](https://raw.githubusercontent.com/Shreyank5478/portfolio/main/public/previews/campusserve.webp)
 
-Live Deployment: **[https://campus-fdb87.web.app](https://campus-fdb87.web.app)**
+## How a repair moves through the app
 
----
+| Student | Technician | Administrator |
+| --- | --- | --- |
+| Reports an issue with its location and tracks progress. | Picks up a request, updates its status and records the resolution. | Reviews the queue and assigns work to staff. |
 
-## Features by Role
+## A bug I fixed
 
-### 1. Students
-- Sign in with a student email.
-- Raise a request (e.g., Electrical, Plumbing, IT) with a description, location, and optional photo.
-- Track the status of active requests (Pending, In Progress, Resolved).
-
-### 2. Staff & Technicians
-- View a feed of all unassigned student requests.
-- Pick up tasks to add them to a personal queue.
-- Update task progress and mark issues as resolved when finished.
-
-### 3. Campus Admins
-- View all requests across the campus in a master dashboard.
-- Manually assign specific tasks to staff members.
-- Manage user accounts and roles.
-
----
+New requests briefly appeared twice. React added a ticket after submission, then the Firestore listener added it again. [Removing the manual update](https://github.com/Shreyank5478/Smart-Campus-Service-Management/commit/2b7086f9f39dc84d4e390ca8103b7c96a866732b) gave the list a single source of updates.
 
 ## Tech Stack
 
@@ -53,7 +41,7 @@ npm install
 1. Create a project in the [Firebase Console](https://console.firebase.google.com/).
 2. Enable Authentication (Email/Password), Firestore Database, and Storage.
 3. Copy `.env.example` to `.env` and fill in the `VITE_FIREBASE_*` settings from your Firebase web app.
-4. Configure Firestore security rules for the roles before using real user data. See the setup documentation in this repository.
+4. Use an isolated test project with sample data. Before a real rollout, restrict role assignment and request updates in [Firestore rules](firestore.rules) and test permissions for each role.
 
 ### 3. Run the App
 ```bash
