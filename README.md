@@ -45,20 +45,21 @@ If you want to run this locally or contribute to the project:
 ### 1. Clone & Install
 ```bash
 git clone https://github.com/Shreyank5478/Smart-Campus-Service-Management.git
-cd "Smart Campus Service Management"
+cd Smart-Campus-Service-Management
 npm install
 ```
 
 ### 2. Configure Firebase
 1. Create a project in the [Firebase Console](https://console.firebase.google.com/).
 2. Enable Authentication (Email/Password), Firestore Database, and Storage.
-3. Add your Firebase config keys into `src/firebase.ts`.
+3. Copy `.env.example` to `.env` and fill in the `VITE_FIREBASE_*` settings from your Firebase web app.
+4. Configure Firestore security rules for the roles before using real user data. See the setup documentation in this repository.
 
 ### 3. Run the App
 ```bash
 npm run dev
 ```
-The app will be available at `http://localhost:3000`.
+Open the local URL displayed by Vite in the terminal.
 
 ---
 
