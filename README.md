@@ -1,5 +1,7 @@
 # Smart Campus Service Management
 
+`React` `TypeScript` `Firebase Authentication` `Cloud Firestore` `Vite`
+
 When a classroom projector breaks, reporting it is only half the problem. Students also need to know who’s working on it and when it’s fixed. I built Smart Campus to keep everyone looking at the same request.
 
 [Open the app](https://campus-fdb87.web.app/) · [Explore the walkthrough without signing in](https://shreyank-parmar.vercel.app/)
@@ -16,7 +18,7 @@ When a classroom projector breaks, reporting it is only half the problem. Studen
 
 New requests briefly appeared twice. React added a ticket after submission, then the Firestore listener added it again. [Removing the manual update](https://github.com/Shreyank5478/Smart-Campus-Service-Management/commit/2b7086f9f39dc84d4e390ca8103b7c96a866732b) gave the list a single source of updates.
 
-## Tech Stack
+## Tech stack
 
 - **Frontend:** React 18 + Vite
 - **Language:** TypeScript
@@ -26,7 +28,7 @@ New requests briefly appeared twice. React added a ticket after submission, then
 
 ---
 
-## Local Setup
+## Local setup
 
 If you want to run this locally or contribute to the project:
 
