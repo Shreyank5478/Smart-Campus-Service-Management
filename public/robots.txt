@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://campus-fdb87.web.app/sitemap.xml

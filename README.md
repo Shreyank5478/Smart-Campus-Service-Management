@@ -4,7 +4,7 @@
 
 When a classroom projector breaks, reporting it is only half the problem. Students also need to know who’s working on it and when it’s fixed. I built Smart Campus to keep everyone looking at the same request.
 
-[Open the app](https://campus-fdb87.web.app/) · [Explore the walkthrough without signing in](https://shreyank-parmar.vercel.app/)
+[Open the app](https://campus-fdb87.web.app/) · [Explore the walkthrough without signing in](https://shreyank-parmar.vercel.app/projects/smart-campus)
 
 ![Smart Campus service request interface](https://raw.githubusercontent.com/Shreyank5478/portfolio/main/public/previews/campusserve.webp)
 
