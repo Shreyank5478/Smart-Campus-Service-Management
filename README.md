@@ -18,6 +18,19 @@ When a classroom projector breaks, reporting it is only half the problem. Studen
 
 New requests briefly appeared twice. React added a ticket after submission, then the Firestore listener added it again. [Removing the manual update](https://github.com/Shreyank5478/Smart-Campus-Service-Management/commit/2b7086f9f39dc84d4e390ca8103b7c96a866732b) gave the list a single source of updates.
 
+### Run the regression test without a Firebase account
+
+From the repository root, run:
+
+```bash
+npm ci
+npm test
+```
+
+The [component test](src/App.test.tsx#L27-L45) simulates a Firestore update arriving before the form finishes submitting. It then sends the same update again. The student should see one matching request, even when the snapshot includes a second student’s ticket.
+
+The test also checks that the listener is removed when the component closes. It uses mock Firebase data, so it doesn’t verify production Firestore permissions.
+
 ## Tech stack
 
 - **Frontend:** React 18 + Vite
