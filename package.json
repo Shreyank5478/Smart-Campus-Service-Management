@@ -53,10 +53,14 @@
             "@types/react-dom": "^19.2.3",
             "@vitejs/plugin-react-swc": "^3.10.2",
             "typescript": "^5.9.3",
-            "vite": "6.3.5"
+            "vite": "6.3.5",
+            "vitest": "^3.2.6",
+            "react-test-renderer": "^18.3.1",
+            "@types/react-test-renderer": "^18.3.2"
       },
       "scripts": {
             "dev": "vite",
-            "build": "vite build"
+            "build": "vite build",
+            "test": "vitest run"
       }
 }
